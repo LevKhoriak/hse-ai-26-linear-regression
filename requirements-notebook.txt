@@ -1,0 +1,5 @@
+-r requirements.txt
+ipykernel
+seaborn==0.13.2
+matplotlib==3.10.9
+fg-data-profiling==4.20.0
