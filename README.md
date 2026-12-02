@@ -2,7 +2,7 @@
 
 [Домашнее задание по линейной регрессии](AI_HW1_Regression_with_inference_pro.ipynb): от анализа данных до приложения, которое оценивает цену автомобиля по его характеристикам.
 
-**Streamlit Community Cloud:** ссылка появится после публикации приложения.
+**Streamlit Community Cloud:** [открыть приложение](https://hse-ai-26-linear-regression-levkhoriak.streamlit.app/).
 
 ## Что было сделано
 
